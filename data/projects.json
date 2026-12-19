@@ -1,0 +1,28 @@
+{
+  "schema_version": 1,
+  "last_updated": "2026-12-19",
+  "projects": [
+    {
+      "slug": "sthir-rakshak",
+      "title": "Sthir-Rakshak",
+      "category": "Mechanical Design",
+      "status": "Team project · proposal & CAD archive",
+      "summary": "A proposed seismic-stabilization platform for haemodialysis equipment, combining a lead-rubber-bearing concept, guided linear motion and an ESP32/MPU6050 monitoring-and-alert architecture. The repository separates proposal claims from verified test evidence.",
+      "tags": ["Mechanical design", "Vibration isolation", "ESP32"],
+      "repository": "https://github.com/asteroidDash/Sthir-Rakshak",
+      "visual": "orbit",
+      "artLabel": "SEISMIC ISOLATION / SIH 2025"
+    },
+    {
+      "slug": "beam-deflection-calculator",
+      "title": "Beam Deflection Calculator",
+      "category": "Engineering Computing",
+      "status": "Academic project",
+      "summary": "A Python-based beam analysis assignment using Euler–Bernoulli beam theory, numerical integration, SciPy and Matplotlib to calculate and visualise deflection and bending-moment behaviour for a simply supported beam under a central point load.",
+      "tags": ["Python", "SciPy", "Matplotlib"],
+      "repository": "https://github.com/asteroidDash/Beam_Deflection_Calculator",
+      "visual": "bars",
+      "artLabel": "NUMERICAL ANALYSIS / PYTHON"
+    }
+  ]
+}
