@@ -1,0 +1,204 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#0b1118">
+  <meta name="description" content="Saayan Dash — Mechanical Engineering student exploring CFD, aerodynamics, aerospace systems, propulsion and advanced energy.">
+  <title>Saayan Dash | Mechanical Engineering Portfolio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/styles.css">
+  <script defer src="assets/main.js"></script>
+</head>
+<body>
+  <div class="site-grid" aria-hidden="true"></div>
+  <header class="site-header">
+    <a class="brand" href="#top" aria-label="Saayan Dash home">
+      <span class="brand-mark">SD<span>.</span></span>
+      <span class="brand-name">ENGINEERING<br>PORTFOLIO</span>
+    </a>
+    <button class="menu-toggle" id="menu-toggle" aria-label="Open navigation" aria-expanded="false">☰</button>
+    <nav class="main-nav" id="main-nav">
+      <a href="#work">Projects</a>
+      <a href="#focus">Research focus</a>
+      <a href="#approach">Approach</a>
+      <a href="#about">About</a>
+      <a class="nav-github" href="https://github.com/asteroidDash" target="_blank" rel="noreferrer">GitHub ↗</a>
+    </nav>
+  </header>
+
+  <main id="top">
+    <section class="hero section-wrap">
+      <div class="hero-copy">
+        <p class="eyebrow"><span class="pulse"></span> MECHANICAL ENGINEERING · VSSUT, INDIA</p>
+        <h1>Engineering systems.<br><span>Understanding physics.</span><br>Building what’s next.</h1>
+        <p class="hero-lede">I’m Saayan Dash, a mechanical engineering undergraduate interested in computational analysis, aerospace systems, propulsion and advanced energy. This is a growing archive of the designs, simulations and engineering questions I work on.</p>
+        <div class="hero-actions">
+          <a class="button button-primary" href="#work">Explore projects <span>↘</span></a>
+          <a class="button button-quiet" href="https://github.com/asteroidDash" target="_blank" rel="noreferrer">View GitHub <span>↗</span></a>
+        </div>
+        <div class="hero-meta">
+          <span><b>01</b> Design & CAD</span>
+          <span><b>02</b> Simulation & analysis</span>
+          <span><b>03</b> Research & systems</span>
+        </div>
+      </div>
+
+      <div class="hero-visual" aria-label="Abstract engineering schematic artwork">
+        <div class="visual-topline"><span>ENGINEERING NOTE / 001</span><span>OD · IN</span></div>
+        <div class="orbit orbit-one"></div>
+        <div class="orbit orbit-two"></div>
+        <div class="visual-core">
+          <div class="core-ring"></div>
+          <div class="core-cross">＋</div>
+          <div class="core-label">ME<br>SYS</div>
+        </div>
+        <div class="vector vector-a"></div>
+        <div class="vector vector-b"></div>
+        <div class="vector vector-c"></div>
+        <div class="visual-coordinate coordinate-a">20°17' N</div>
+        <div class="visual-coordinate coordinate-b">85°49' E</div>
+        <div class="visual-caption"><span class="caption-line"></span><span>FROM CONCEPT<br>TO ENGINEERING EVIDENCE</span></div>
+        <div class="visual-index">SD / 2026</div>
+      </div>
+    </section>
+
+    <section class="ticker" aria-label="Areas of interest">
+      <div class="ticker-track">
+        <span>CFD & AERODYNAMICS</span><i>✳</i><span>SPACE SYSTEMS</span><i>✳</i><span>THERMAL ENGINEERING</span><i>✳</i><span>PROPULSION</span><i>✳</i><span>ADVANCED ENERGY</span><i>✳</i><span>ENGINEERING COMPUTATION</span><i>✳</i>
+      </div>
+    </section>
+
+    <section class="section-wrap section-block" id="work">
+      <div class="section-heading">
+        <div>
+          <p class="eyebrow">01 / SELECTED WORK</p>
+          <h2>Projects & <span>technical work</span></h2>
+        </div>
+        <p class="section-intro">A selection of engineering work with its own repository. Each project page is intended to show the problem, method, evidence and lessons — not just the final render.</p>
+      </div>
+      <div class="project-toolbar">
+        <div class="filter-group" id="project-filters" aria-label="Filter projects">
+          <button class="filter-button active" data-filter="All">All work</button>
+          <button class="filter-button" data-filter="Mechanical Design">Mechanical design</button>
+          <button class="filter-button" data-filter="Engineering Computing">Engineering computing</button>
+        </div>
+        <span class="project-count" id="project-count">Loading projects…</span>
+      </div>
+      <div class="project-grid" id="project-grid">
+        <div class="project-loading">Loading project archive <span>···</span></div>
+      </div>
+      <p class="archive-note"><span class="note-dot"></span> Project information is maintained in <code>data/projects.json</code> and linked to its GitHub repository.</p>
+    </section>
+
+    <section class="section-wrap section-block focus-section" id="focus">
+      <div class="section-heading">
+        <div>
+          <p class="eyebrow">02 / RESEARCH DIRECTION</p>
+          <h2>Where I want to <span>go deeper</span></h2>
+        </div>
+        <p class="section-intro">These are the technical areas guiding my learning and future projects. They are interests and research directions, not claims of completed research.</p>
+      </div>
+      <div class="focus-grid">
+        <article class="focus-card focus-featured">
+          <div class="focus-number">A / 01</div>
+          <div class="focus-icon">↗</div>
+          <h3>CFD & aerodynamics</h3>
+          <p>Fluid mechanics, compressible flow, external aerodynamics, turbulence modelling, meshing and numerical verification.</p>
+          <div class="focus-tags"><span>ANSYS Fluent</span><span>OpenFOAM</span><span>Flow physics</span></div>
+        </article>
+        <article class="focus-card">
+          <div class="focus-number">A / 02</div>
+          <div class="focus-icon">⌁</div>
+          <h3>Aerospace & space systems</h3>
+          <p>Rocketry, CanSat structures, flight hardware, stability, mechanisms and integrated space-system design.</p>
+          <div class="focus-tags"><span>CAD</span><span>Structures</span><span>Systems</span></div>
+        </article>
+        <article class="focus-card">
+          <div class="focus-number">A / 03</div>
+          <div class="focus-icon">◒</div>
+          <h3>Thermal & propulsion</h3>
+          <p>Heat transfer, thermal design, turbomachinery, jet engines, nozzle flows and propulsion-system analysis.</p>
+          <div class="focus-tags"><span>Thermodynamics</span><span>CFD</span><span>Energy conversion</span></div>
+        </article>
+        <article class="focus-card">
+          <div class="focus-number">A / 04</div>
+          <div class="focus-icon">⚛</div>
+          <h3>Nuclear & advanced energy</h3>
+          <p>Reactor systems, nuclear energy technologies, plasma physics, fusion concepts and small modular reactors.</p>
+          <div class="focus-tags"><span>Energy systems</span><span>Heat transfer</span><span>Multiphysics</span></div>
+        </article>
+        <article class="focus-card">
+          <div class="focus-number">A / 05</div>
+          <div class="focus-icon">⌘</div>
+          <h3>Engineering computation</h3>
+          <p>Python, numerical methods, data analysis and machine learning applied to mechanical and aerospace problems.</p>
+          <div class="focus-tags"><span>Python</span><span>Numerical methods</span><span>Machine learning</span></div>
+        </article>
+      </div>
+    </section>
+
+    <section class="approach-band" id="approach">
+      <div class="section-wrap approach-inner">
+        <div class="approach-title">
+          <p class="eyebrow">03 / ENGINEERING METHOD</p>
+          <h2>Good engineering is<br><span>more than a result.</span></h2>
+          <p>I want every project to show the reasoning behind the outcome — from assumptions and boundary conditions to validation and limitations.</p>
+        </div>
+        <div class="method-list">
+          <div class="method-row"><span class="method-id">01</span><div><h3>Define the problem</h3><p>Set objectives, constraints, assumptions and measurable success criteria.</p></div><span class="method-arrow">↗</span></div>
+          <div class="method-row"><span class="method-id">02</span><div><h3>Model the system</h3><p>Build the geometry, establish governing physics and select a suitable method.</p></div><span class="method-arrow">↗</span></div>
+          <div class="method-row"><span class="method-id">03</span><div><h3>Analyse & verify</h3><p>Check numerical settings, sensitivity, units and consistency with theory.</p></div><span class="method-arrow">↗</span></div>
+          <div class="method-row"><span class="method-id">04</span><div><h3>Document the evidence</h3><p>Share results, limitations, references and reproducible project files.</p></div><span class="method-arrow">↗</span></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section-wrap section-block about-section" id="about">
+      <div class="section-heading">
+        <div>
+          <p class="eyebrow">04 / ABOUT</p>
+          <h2>A mechanical engineer in <span>the making.</span></h2>
+        </div>
+        <p class="section-intro">I’m pursuing a broad engineering foundation while building depth in simulation, design and research-oriented problem solving.</p>
+      </div>
+      <div class="about-grid">
+        <div class="about-statement">
+          <p>Currently pursuing a B.Tech in Mechanical Engineering at <strong>Veer Surendra Sai University of Technology (VSSUT), Burla</strong>.</p>
+          <p>My interests sit across mechanical design, computational engineering and aerospace/energy technologies. I enjoy connecting physical intuition with CAD, simulation and code.</p>
+          <a class="text-link" href="https://github.com/asteroidDash" target="_blank" rel="noreferrer">Follow my work on GitHub <span>↗</span></a>
+        </div>
+        <div class="about-facts">
+          <div class="fact-row"><span>BASE</span><strong>Odisha, India</strong></div>
+          <div class="fact-row"><span>EDUCATION</span><strong>B.Tech · Mechanical Engineering</strong></div>
+          <div class="fact-row"><span>DESIGN TOOLS</span><strong>CATIA V5 · Fusion 360</strong></div>
+          <div class="fact-row"><span>CAE</span><strong>ANSYS Fluent · Workbench</strong></div>
+          <div class="fact-row"><span>COMPUTING</span><strong>Python · MATLAB (learning)</strong></div>
+          <div class="fact-row"><span>RECOGNITION</span><strong>CADathon 2025 · 1st Prize</strong></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="closing-section">
+      <div class="section-wrap closing-inner">
+        <p class="eyebrow">LET’S CONNECT / COLLABORATE / BUILD</p>
+        <h2>Curious about the work?<br><span>Let’s talk engineering.</span></h2>
+        <div class="closing-actions">
+          <a class="button button-primary" href="https://github.com/asteroidDash" target="_blank" rel="noreferrer">Explore my GitHub <span>↗</span></a>
+          <a class="button button-quiet" href="https://github.com/asteroidDash?tab=repositories" target="_blank" rel="noreferrer">Browse all repositories <span>↗</span></a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="section-wrap footer-inner">
+      <a class="brand footer-brand" href="#top"><span class="brand-mark">SD<span>.</span></span></a>
+      <span>© <span id="year"></span> Saayan Dash · Built around engineering curiosity.</span>
+      <a href="#top" class="back-top">Back to top ↑</a>
+    </div>
+  </footer>
+</body>
+</html>
