@@ -1,56 +1,60 @@
-# Saayan Dash
+# Resume-Portfolio
 
-### Mechanical Engineering Undergraduate | CFD & Aerodynamics | Aerospace & Energy Systems
+Personal engineering portfolio website for Saayan Dash.
 
-I am a Mechanical Engineering undergraduate at **Veer Surendra Sai University of Technology (VSSUT), Burla, India**. I am interested in engineering design, computational analysis, and research at the intersection of fluid mechanics, aerospace systems, propulsion, and energy technologies.
+**Live site:** Configure GitHub Pages for this repository after the initial deployment check.  
+**Source repository:** https://github.com/asteroidDash/Resume-Portfolio
 
-I use this GitHub profile to document engineering projects, simulation workflows, design decisions, technical reports, and computational tools. My goal is to make each project reproducible and understandable by sharing its methodology, assumptions, results, limitations, and supporting files wherever publication is permitted.
+## Structure
 
-## Technical interests
+```text
+Resume-Portfolio/
+├── index.html
+├── assets/
+│   ├── styles.css
+│   └── main.js
+├── data/
+│   └── projects.json
+└── README.md
+```
 
-- **CFD & Aerodynamics:** compressible flow, external aerodynamics, turbulence, meshing, and flow-field analysis
-- **Aerospace & Space Systems:** rocketry, CanSat systems, flight hardware, and mechanical subsystems
-- **Thermal Engineering & Propulsion:** heat transfer, nozzle thermal analysis, and propulsion-system studies
-- **Nuclear & Advanced Energy:** nuclear energy systems, thermal systems, and emerging energy technologies
-- **Engineering Computing:** numerical methods, Python-based analysis, visualization, and machine learning applications in engineering
+## How the site works
 
-## Tools and technologies
+- `index.html` defines the page structure and sections.
+- `assets/styles.css` contains the responsive visual design.
+- `assets/main.js` loads and renders project cards.
+- `data/projects.json` is the project-content source used by the website.
 
-| Area | Tools |
-|---|---|
-| CFD / CAE | ANSYS Fluent, ANSYS Workbench |
-| CAD | CATIA V5, Autodesk Fusion 360 |
-| Programming & analysis | Python, NumPy, SciPy, Matplotlib |
-| Developing skills | OpenFOAM, MATLAB, machine learning for engineering |
+The portfolio is intentionally static and dependency-free. GitHub is the source-control and content backend; the project metadata is read from the repository when the site is served.
 
-I distinguish between tools I have used in projects or training and tools I am currently developing skills in. Individual project repositories explain the actual software and methods used.
+## Add a project
 
-## Selected engineering work
+Add a new object to the `projects` array in `data/projects.json`:
 
-- **[Sthir-Rakshak](https://github.com/asteroidDash/Sthir-Rakshak)** — An earthquake-resilient stabilization platform for dialysis equipment, using base isolation and sensor-based monitoring.
-- **[Beam Deflection Calculator](https://github.com/asteroidDash/Beam_Deflection_Calculator)** — A Python-based beam analysis assignment using Euler–Bernoulli beam theory, numerical integration, SciPy, and Matplotlib.
+```json
+{
+  "slug": "project-slug",
+  "title": "Project title",
+  "category": "Mechanical Design",
+  "status": "In progress",
+  "summary": "A factual summary of the engineering work.",
+  "tags": ["CAD", "Analysis"],
+  "repository": "https://github.com/asteroidDash/repository-name",
+  "visual": "orbit",
+  "artLabel": "PROJECT / DISCIPLINE"
+}
+```
 
-More project repositories will be added as their documentation and publishable technical material are prepared.
+Supported category filters currently include `Mechanical Design` and `Engineering Computing`. If you add a new category, add a matching filter button in `index.html`.
 
-## Activities and achievements
+## Deploy with GitHub Pages
 
-- First Prize — **CADathon 2025**, IIT Bhubaneswar, with Team Fusion Front.
-- Technical involvement in student innovation and rocketry activities.
+1. Open repository **Settings → Pages**.
+2. Under **Build and deployment**, choose **Deploy from a branch**.
+3. Select branch `main` and folder `/(root)`.
+4. Save and wait for the Pages build to complete.
+5. The expected site address is `https://asteroiddash.github.io/Resume-Portfolio/`.
 
-## How I document projects
+## Publishing and content policy
 
-Where applicable, project repositories are organized around:
-
-1. Problem statement and engineering objectives
-2. Theory, assumptions, and governing equations
-3. Geometry, design, and computational methodology
-4. Simulation setup or experimental procedure
-5. Results, plots, and interpretation
-6. Validation, limitations, and future work
-7. References and supporting documentation
-
-I aim to share technically useful work while respecting intellectual-property rights, institutional restrictions, and project confidentiality.
-
----
-
-*This profile is being developed as a living archive of my engineering projects, research interests, and technical learning.*
+Only publish project information, photographs, simulation data and documents that are approved for public distribution. Clearly distinguish proposal concepts, calculations, simulations and measured test results. Do not publish private team details or confidential institutional files.
